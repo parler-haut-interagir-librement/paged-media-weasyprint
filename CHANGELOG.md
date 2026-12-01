@@ -1,8 +1,18 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/paged-media-weasyprint` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.1-alpha - 2026-12-01
+
+### Security
+
+- Requires `phil/paged-media-bundle` 0.1.2-alpha, which writes a job unreadable by the other users of the machine from
+  its first byte, and no longer accepts the vulnerable versions of its own dependencies; earlier versions are no longer
+  accepted.
 
 ## 0.1.0-alpha - 2026-11-13
 
